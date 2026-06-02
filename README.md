@@ -23,7 +23,7 @@ A simple project scaffolding CLI that currently generates starter Node.js applic
 You can run AppForge instantly without installing it globally by using `npx`:
 
 ```bash
-npx appforge
+npx appforge-toolkit
 ```
 
 ### Global Installation (Optional)
@@ -31,8 +31,8 @@ npx appforge
 If you prefer to have it installed globally on your system:
 
 ```bash
-npm install -g appforge
-appforge
+npm install -g appforge-toolkit
+appforge-toolkit
 ```
 
 You will be prompted for:
@@ -84,7 +84,7 @@ Generates a TypeScript-based Node.js application with a preconfigured TypeScript
 ## Example
 
 ```bash
-npx appforge
+npx appforge-toolkit
 ```
 
 ```text
