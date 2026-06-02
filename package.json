@@ -1,0 +1,47 @@
+{
+  "name": "appforge",
+  "version": "1.0.0",
+  "description": "A simple project scaffolding CLI that currently generates starter Node.js applications with a predefined project structure (support for other stacks and frameworks will be added in the future).",
+  "author": "Milan K Jain",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "appforge": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/milankj/appforge.git"
+  },
+  "files": [
+    "dist",
+    "templates",
+    "README.md"
+  ],
+  "keywords": [
+    "cli",
+    "scaffold",
+    "generator",
+    "boilerplate",
+    "create-app",
+    "nodejs",
+    "express",
+    "typescript-template",
+    "project-generator",
+    "appforge"
+  ],
+  "dependencies": {
+    "inquirer": "^14.0.2"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^25.9.1",
+    "fs-extra": "^11.3.5",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}

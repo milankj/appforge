@@ -1,0 +1,8 @@
+# dependencies
+node_modules/
+
+#environments
+.env
+
+# os generated
+.DS_Store
