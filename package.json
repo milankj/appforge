@@ -1,5 +1,5 @@
 {
-  "name": "appforge",
+  "name": "@milankj/appforge",
   "version": "1.0.0",
   "description": "A simple project scaffolding CLI that currently generates starter Node.js applications with a predefined project structure (support for other stacks and frameworks will be added in the future).",
   "author": "Milan K Jain",
